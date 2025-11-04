@@ -25,7 +25,7 @@ SECRET_KEY = '@u-wp)31nc2$-t@yd%e%b743uu(!wb&@9)v2a3bew))*7bji*$'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['35851beb604e4fe0823847ed15d47eb0.vfs.cloud9.us-east-1.amazonaws.com']
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
